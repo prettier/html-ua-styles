@@ -501,7 +501,7 @@ export default [
     styles: [
       {
         property: 'color',
-        value: '#0000EE',
+        value: 'LinkText',
       },
     ],
   },
@@ -511,23 +511,23 @@ export default [
     styles: [
       {
         property: 'color',
-        value: '#551A8B',
+        value: 'VisitedText',
       },
     ],
   },
   {
     type: 'Styles',
-    selectors: [':link:active', ':visited:active'],
+    selectors: [':any-link:active'],
     styles: [
       {
         property: 'color',
-        value: '#FF0000',
+        value: 'ActiveText',
       },
     ],
   },
   {
     type: 'Styles',
-    selectors: [':link', ':visited'],
+    selectors: [':any-link'],
     styles: [
       {
         property: 'text-decoration',
@@ -891,7 +891,7 @@ export default [
       },
       {
         property: 'font-size',
-        value: '2.00em',
+        value: '2em',
       },
     ],
   },
@@ -905,7 +905,7 @@ export default [
       },
       {
         property: 'font-size',
-        value: '1.50em',
+        value: '1.5em',
       },
     ],
   },
@@ -915,7 +915,7 @@ export default [
     styles: [
       {
         property: 'margin-block',
-        value: '1.00em',
+        value: '1em',
       },
       {
         property: 'font-size',
@@ -933,7 +933,7 @@ export default [
       },
       {
         property: 'font-size',
-        value: '1.00em',
+        value: '1em',
       },
     ],
   },
@@ -956,12 +956,12 @@ export default [
     selectors: [':heading(6, 7, 8, 9)'],
     styles: [
       {
-        property: 'font-size',
-        value: '0.67em',
-      },
-      {
         property: 'margin-block',
         value: '2.33em',
+      },
+      {
+        property: 'font-size',
+        value: '0.67em',
       },
     ],
   },
@@ -2587,6 +2587,16 @@ export default [
   },
   {
     type: 'Styles',
+    selectors: ['select selectedcontent > option:not(:checked)'],
+    styles: [
+      {
+        property: 'display',
+        value: 'none',
+      },
+    ],
+  },
+  {
+    type: 'Styles',
     selectors: ['select'],
     styles: [
       {
@@ -2647,7 +2657,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: ['select option:enabled:hover'],
+    selectors: ['select option:not(selectedcontent option):enabled:hover'],
     styles: [
       {
         property: 'background-color',
@@ -2657,7 +2667,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: ['select option:enabled:active'],
+    selectors: ['select option:not(selectedcontent option):enabled:active'],
     styles: [
       {
         property: 'background-color',
@@ -2667,7 +2677,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: ['select option:disabled'],
+    selectors: ['select option:not(selectedcontent option):disabled'],
     styles: [
       {
         property: 'color',
@@ -2677,7 +2687,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: ['select option'],
+    selectors: ['select option:not(selectedcontent option)'],
     styles: [
       {
         property: 'min-inline-size',
