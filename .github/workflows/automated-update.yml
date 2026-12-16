@@ -7,6 +7,10 @@ on:
     - cron: '0 0 * * 5'
 
 jobs:
+  keep-scheduled-workflow-activity:
+    name: Keep scheduled task alive
+    uses: WaterLemons2k/scheduled-workflow-activity-action/.github/workflows/reusable.yml@v2
+
   update:
     permissions:
       pull-requests: write
