@@ -5,8 +5,11 @@ on:
     tags:
       - v*
 
+permissions: {}
+
 jobs:
   publish:
+    if: ${{ !github.event.repository.fork }}
     runs-on: ubuntu-latest
     permissions:
       id-token: write
@@ -16,7 +19,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: 'lts/*'
-      - run: npm pkg delete scripts devDependencies packageManager
+      - run: npm pkg delete scripts devDependencies packageManager c8
       - run: |
           node --version
           npm --version
