@@ -269,7 +269,7 @@ export default [
     styles: [
       {
         property: 'background',
-        value: 'rgba(0,0,0,0.1)',
+        value: 'rgba(0, 0, 0, 0.1)',
       },
     ],
   },
@@ -2729,7 +2729,7 @@ export default [
     styles: [
       {
         property: 'content',
-        value: "'\\2713' / ''",
+        value: '"\\2713" / ""',
       },
     ],
   },
