@@ -41,9 +41,9 @@
     "lint:package-json": "yarn run fix:package-json --check",
     "lint:prettier": "prettier . --check",
     "release": "run-s dist",
-    "update": "node ./scripts/update.js",
     "test": "node --test",
-    "test-coverage": "c8 yarn test"
+    "test-coverage": "c8 yarn test",
+    "update": "node ./scripts/update.js"
   },
   "devDependencies": {
     "@fisker/eslint-config": "16.1.1",
