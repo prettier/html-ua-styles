@@ -41,16 +41,19 @@
     "lint:package-json": "yarn run fix:package-json --check",
     "lint:prettier": "prettier . --check",
     "release": "run-s dist",
-    "update": "node ./scripts/update.js"
+    "update": "node ./scripts/update.js",
+    "test": "node --test",
+    "test-coverage": "c8 yarn test"
   },
   "devDependencies": {
     "@fisker/eslint-config": "16.1.1",
     "@fisker/lint-staged-config": "4.0.1",
     "@fisker/markdownlint-cli2-config": "0.1.0",
     "@fisker/prettier-config": "6.0.1",
+    "c8": "12.0.0",
     "cheerio": "1.2.0",
     "css-tree": "3.2.1",
-    "css-what": "8.1.0",
+    "css-what": "8.0.0",
     "del-cli": "8.0.1",
     "eslint": "10.17.0",
     "markdownlint-cli2": "0.24.2",
