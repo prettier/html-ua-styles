@@ -31,10 +31,13 @@ jobs:
       - name: Update Data
         run: yarn update
 
+      - name: Prepare
+        run: echo "CURRENT_DATE=$(date +'%Y-%m-%d')" >> "$GITHUB_ENV"
+
       - name: Create Pull Request
         uses: peter-evans/create-pull-request@v8
         with:
-          commit-message: Update data
-          branch: automated-update
+          commit-message: Sync with spec (${{ env.CURRENT_DATE }})
+          branch: automated-update-${{ env.CURRENT_DATE }}
           branch-suffix: timestamp
-          title: Update data
+          title: Sync with spec (${{ env.CURRENT_DATE }})
