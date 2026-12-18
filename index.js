@@ -883,7 +883,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: [':heading(1)'],
+    selectors: [':heading(\\31 )'],
     styles: [
       {
         property: 'margin-block',
@@ -897,7 +897,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: [':heading(2)'],
+    selectors: [':heading(\\32 )'],
     styles: [
       {
         property: 'margin-block',
@@ -911,7 +911,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: [':heading(3)'],
+    selectors: [':heading(\\33 )'],
     styles: [
       {
         property: 'margin-block',
@@ -925,7 +925,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: [':heading(4)'],
+    selectors: [':heading(\\34 )'],
     styles: [
       {
         property: 'margin-block',
@@ -939,7 +939,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: [':heading(5)'],
+    selectors: [':heading(\\35 )'],
     styles: [
       {
         property: 'margin-block',
@@ -953,7 +953,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: [':heading(6, 7, 8, 9)'],
+    selectors: [':heading(\\36 , 7, 8, 9)'],
     styles: [
       {
         property: 'margin-block',
@@ -1083,7 +1083,7 @@ export default [
   },
   {
     type: 'Styles',
-    selectors: ['ol[type="1"]', 'li[type="1"]'],
+    selectors: ['ol[type="\\31 "]', 'li[type="\\31 "]'],
     styles: [
       {
         property: 'list-style-type',
